@@ -1,17 +1,16 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&width=435&lines=%E6%97%B6%E9%97%B4%E4%B8%8D%E5%9C%A8%E4%BA%8E%E4%BD%A0%E6%8B%A5%E6%9C%89%E5%A4%9A%E5%B0%91%EF%BC%8C%E8%80%8C%E5%9C%A8%E4%BA%8E%E4%BD%A0%E6%80%8E%E6%A0%B7%E4%BD%BF%E7%94%A8)](https://git.io/typing-svg)
+<div align="center">
 
+<img src="assets/motto.svg" alt="时间不在于你拥有多少，而在于你怎样使用" width="534" />
 
-<!--
-**rfhdw0102/rfhdw0102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br /><br />
 
-Here are some ideas to get you started:
+<picture>
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/rfhdw0102/rfhdw0102/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/rfhdw0102/rfhdw0102/output/github-contribution-grid-snake.svg" />
+  <img alt="contribution snake"
+    src="https://raw.githubusercontent.com/rfhdw0102/rfhdw0102/output/github-contribution-grid-snake.svg" />
+</picture>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
